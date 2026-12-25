@@ -10,9 +10,6 @@ permissions:
 jobs:
   playwright:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: 01-cicd-pipeline-visualizer
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
