@@ -1,0 +1,10 @@
+{
+  "name": "CI/CD Pipeline Visualizer",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "postCreateCommand": "bash scripts/build.sh",
+  "customizations": { "vscode": { "extensions": ["github.copilot", "editorconfig.editorconfig"] } }
+}

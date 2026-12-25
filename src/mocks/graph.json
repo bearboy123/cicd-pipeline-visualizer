@@ -1,0 +1,16 @@
+{
+  "runId": "mock",
+  "nodes": [
+    { "id": "build", "label": "build", "status": "success", "durationMs": 62000, "x": 0, "y": 100 },
+    { "id": "test-unit", "label": "test-unit", "status": "success", "durationMs": 41000, "x": 250, "y": 0 },
+    { "id": "test-e2e", "label": "test-e2e", "status": "failure", "durationMs": 118000, "x": 250, "y": 200 },
+    { "id": "deploy", "label": "deploy", "status": "queued", "durationMs": 0, "x": 500, "y": 100 },
+    { "id": "lint", "label": "lint", "status": "success", "durationMs": 18000, "x": 0, "y": 300 }
+  ],
+  "edges": [
+    { "source": "build", "target": "test-unit" },
+    { "source": "build", "target": "test-e2e" },
+    { "source": "test-unit", "target": "deploy" },
+    { "source": "test-e2e", "target": "deploy" }
+  ]
+}
